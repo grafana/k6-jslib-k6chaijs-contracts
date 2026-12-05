@@ -5,9 +5,9 @@
   "description": "Create a k6chaijs-contract build",
   "main": "src/index.js",
   "devDependencies": {
-    "@babel/core": "8.1.4",
-    "@babel/plugin-transform-block-scoping": "8.1.4",
-    "@babel/preset-env": "8.1.4",
+    "@babel/core": "8.1.5",
+    "@babel/plugin-transform-block-scoping": "8.1.5",
+    "@babel/preset-env": "8.1.5",
     "babel-loader": "10.1.1",
     "chai": "6.3.0",
     "terser-webpack-plugin": "5.6.1",
